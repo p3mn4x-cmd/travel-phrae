@@ -1,0 +1,189 @@
+ <!doctype html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Kanit:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet">
+  <title>ที่ตั้งและอาณาเขต</title>
+  <style>
+    body { font-family: 'Kanit',sans-serif; }
+    .hero {
+      background: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
+                  url("img/แพร่01.jpg") center/cover no-repeat;
+      color: #fff;
+      padding: 72px 0;
+    }
+    .section-card { border-radius: 16px; }
+    .small-note { font-size: .95rem; color: #555; }
+    header{
+      background:#9faaa4;
+      color:white;
+      padding:30px 15px;
+      text-align:center;
+    }
+    .container{
+      max-width:900px;
+      margin:20px auto;
+      padding:0 15px;
+    }
+    .card{
+      background:white;
+      border-radius:12px;
+      padding:18px;
+      box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    }
+    h2{ margin-top:0; }
+    ul{ margin-top:8px; }
+    .gallery{
+  width: min(1200px, 100%); 
+  margin: 0 auto;           
+  padding: 16px;
+
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+
+.gallery-item{
+  text-align: center;
+}
+
+.gallery-item img{
+  width: 100%;
+  height: 220px;       
+  object-fit: cover;
+  display: block;
+  border-radius: 10px;
+}
+@media (max-width: 992px){
+  .gallery{ grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 576px){
+  .gallery{ grid-template-columns: 1fr; }
+}
+header{
+  background: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
+              url("img/แพร่01.jpg") center/cover no-repeat;
+  padding: 72px 15px;
+  text-align:center;
+}
+
+header h1{
+  color: #ffffff; 
+}
+  </style>
+</head>
+
+<body>
+    
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="index.html">เที่ยวแพร่</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">หน้าแรก</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="travel.html">สถานที่ท่องเที่ยว</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">
+                            ประวัติแพร่
+                        </a>
+                        <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                            <li><a class="dropdown-item" href="history.html">ประวัติ</a></li>
+                            <li><a class="dropdown-item" href="address.html">ที่ตั้งและอาณาเขต</a></li>
+                            <li><a class="dropdown-item" href="bangked.html">การแบ่งเขตการปกครอง</a></li>
+                        </ul>
+                    </li>
+                </ul>
+                <form class="d-flex">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+                    <button class="btn btn-outline-light" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+  <header>
+    <h1>จังหวัดแพร่</h1>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>ที่ตั้งและอาณาเขต</h2>
+
+      <h3>ที่ตั้ง</h3>
+      <p>
+        จังหวัดแพร่ตั้งอยู่ในภาคเหนือของประเทศไทย
+        เป็นจังหวัดที่มีเมืองเก่าและมีความสำคัญทางประวัติศาสตร์
+      </p>
+
+      <h3>อาณาเขตติดต่อ</h3>
+      <ul>
+        <li><b>ทิศเหนือ</b> ติดกับ จังหวัดพะเยา และ จังหวัดน่าน</li>
+        <li><b>ทิศตะวันออก</b> ติดกับ จังหวัดน่าน</li>
+        <li><b>ทิศตะวันตก</b> ติดกับ จังหวัดลำปาง</li>
+        <li><b>ทิศใต้</b> ติดกับ จังหวัดอุตรดิตถ์ และ จังหวัดสุโขทัย</li>
+      </ul>
+
+      <p style="color:#666; font-size:14px;">
+
+      </p>
+    </div>
+  </div>
+
+<h2 class="text-center mt-5">รูปภาพสถานที่อื่นๆ เพิ่มเติม</h2>
+<div class="gallery">
+
+    <div class="gallery-item">
+        <a target="_blank" href="img/แพร่01.jpg">
+            <img src="img/แพร่01.jpg" alt="Cinque Terre" width="600" height="400">
+        </a>
+        <div class="desc">ถนนลอยฟ้าแพร่</div>
+    </div>
+
+    <div class="gallery-item">
+        <a target="_blank" href="img/แพร่02.jpg">
+            <img src="img/แพร่02.jpg" alt="Forest" width="600" height="400">
+        </a>
+        <div class="desc">วัดพระธาตุสุโทนมงคลคีรี</div>
+    </div>
+
+    <div class="gallery-item">
+        <a target="_blank" href="img/แพร่03.jpg">
+            <img src="img/แพร่03.jpg" alt="Northern Lights" width="600" height="400">
+        </a>
+        <div class="desc">วัดนาคูหา</div>
+    </div>
+
+    <div class="gallery-item">
+        <a target="_blank" href="img/แพร่04.jpg">
+            <img src="img/แพร่04.jpg" alt="Mountains" width="600" height="400">
+        </a>
+        <div class="desc">คุ้มวิชัยราชา</div>
+    </div>
+
+</div>
+
+</body>
+</html>
